@@ -1,0 +1,315 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import "tailwindcss";
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+.poppins {
+  font-family: "Poppins", sans-serif;
+}
+
+.bebas {
+  font-family: "Bebas Neue", sans-serif;
+}
+
+@layer base {
+  :root {
+    --background: 220 13% 7%;
+    --foreground: 0 0% 95%;
+    --card: 220 13% 9%;
+    --card-foreground: 0 0% 95%;
+    --popover: 220 13% 9%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 142 76% 36%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 13% 15%;
+    --secondary-foreground: 0 0% 85%;
+    --muted: 220 13% 12%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 142 76% 36%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 13% 15%;
+    --input: 220 13% 12%;
+    --ring: 142 76% 36%;
+    --radius: 0.375rem;
+    /* cinema tokens... */
+    --cinema-dark: 220 13% 5%;
+    --cinema-medium: 220 13% 12%;
+    --cinema-light: 220 13% 20%;
+    --cinema-accent: 142 76% 36%;
+    --cinema-accent-hover: 142 76% 42%;
+    --cinema-text: 0 0% 95%;
+    --cinema-text-muted: 0 0% 65%;
+    --cinema-text-subtle: 0 0% 50%;
+    /* rating */
+    --rating-excellent: 142 76% 36%;
+    --rating-good: 45 93% 47%;
+    --rating-average: 39 96% 50%;
+    --rating-poor: 0 84% 60%;
+    --sidebar-background: 220 13% 7%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 142 76% 36%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 13% 12%;
+    --sidebar-accent-foreground: 0 0% 85%;
+    --sidebar-border: 220 13% 15%;
+    --sidebar-ring: 142 76% 36%;
+    /* Fancy Button Colors */
+    --fancy-border: 36 11% 65%;
+    --fancy-bg: 36 11% 65%;
+    --fancy-text: 0 0% 0%;
+    --fancy-text-hover: 0 0% 0%;
+    --fancy-accent: 0 0% 13%;
+    --fancy-line: 36 11% 65%;
+    --loading-background: 0 0% 13%;
+    --loading-dot: 46 100% 94%;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  /* base */
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+  }
+}
+
+@layer utilities {
+  /* backgrounds */
+  .bg-background {
+    background-color: hsl(var(--background));
+  }
+  .bg-card {
+    background-color: hsl(var(--card));
+  }
+  .bg-popover {
+    background-color: hsl(var(--popover));
+  }
+  .bg-primary {
+    background-color: hsl(var(--primary));
+  }
+  .bg-secondary {
+    background-color: hsl(var(--secondary));
+  }
+  .bg-muted {
+    background-color: hsl(var(--muted));
+  }
+  .bg-accent {
+    background-color: hsl(var(--accent));
+  }
+  .bg-destructive {
+    background-color: hsl(var(--destructive));
+  }
+  .bg-sidebar {
+    background-color: hsl(var(--sidebar-background));
+  }
+
+  /* texto */
+  .text-foreground {
+    color: hsl(var(--foreground));
+  }
+  .text-card-foreground {
+    color: hsl(var(--card-foreground));
+  }
+  .text-popover-foreground {
+    color: hsl(var(--popover-foreground));
+  }
+  .text-primary-foreground {
+    color: hsl(var(--primary-foreground));
+  }
+  .text-secondary-foreground {
+    color: hsl(var(--secondary-foreground));
+  }
+  .text-muted-foreground {
+    color: hsl(var(--muted-foreground));
+  }
+  .text-accent-foreground {
+    color: hsl(var(--accent-foreground));
+  }
+  .text-destructive-foreground {
+    color: hsl(var(--destructive-foreground));
+  }
+  .text-sidebar-foreground {
+    color: hsl(var(--sidebar-foreground));
+  }
+
+  /* borders */
+  .border-border {
+    border-color: hsl(var(--border));
+  }
+  .border-input {
+    border-color: hsl(var(--input));
+  }
+  .border-sidebar {
+    border-color: hsl(var(--sidebar-border));
+  }
+
+  /* radius */
+  .rounded-custom {
+    border-radius: var(--radius);
+  }
+
+  /* cinema tokens */
+  .bg-cinema-dark {
+    background-color: hsl(var(--cinema-dark));
+  }
+  .bg-cinema-medium {
+    background-color: hsl(var(--cinema-medium));
+  }
+  .bg-cinema-light {
+    background-color: hsl(var(--cinema-light));
+  }
+  .bg-cinema-accent {
+    background-color: hsl(var(--cinema-accent));
+  }
+  .bg-cinema-accent-hover:hover {
+    background-color: hsl(var(--cinema-accent-hover));
+  }
+
+  .text-cinema {
+    color: hsl(var(--cinema-text));
+  }
+  .text-cinema-muted {
+    color: hsl(var(--cinema-text-muted));
+  }
+  .text-cinema-subtle {
+    color: hsl(var(--cinema-text-subtle));
+  }
+
+  /* rating */
+  .text-rating-excellent {
+    color: hsl(var(--rating-excellent));
+  }
+  .text-rating-good {
+    color: hsl(var(--rating-good));
+  }
+  .text-rating-average {
+    color: hsl(var(--rating-average));
+  }
+  .text-rating-poor {
+    color: hsl(var(--rating-poor));
+  }
+
+  .ring-primary {
+    --tw-ring-color: hsl(var(--ring));
+  }
+  .ring-sidebar {
+    --tw-ring-color: hsl(var(--sidebar-ring));
+  }
+}
+
+.bouncing-dots-loader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50px;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  background-color: #3f51b5;
+  border-radius: 50%;
+  margin: 0 2px;
+  animation: bounce 0.6s infinite alternate;
+}
+
+.dot:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.dot:nth-child(3) {
+  animation-delay: 0.6s;
+}
+
+@keyframes bounce {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-10px);
+  }
+}
+
+.fancy-button {
+  @apply relative inline-block cursor-pointer outline-none overflow-visible;
+  @apply text-center no-underline select-none;
+  @apply bg-transparent border-2 font-bold tracking-wider;
+  @apply py-3 px-6 text-[11px] transition-all duration-300 ease-in-out;
+  @apply float-right;
+  border-color: hsl(var(--fancy-border));
+}
+
+.fancy-button::before {
+  content: " ";
+  @apply w-6 h-0.5 absolute top-1/2 left-6;
+  @apply transform -translate-y-1/2 origin-center;
+  @apply transition-all duration-300 ease-linear;
+  background-color: hsl(var(--fancy-line));
+}
+
+.fancy-button .text {
+  @apply text-lg leading-[1.33333] pl-8 block text-left;
+  @apply transition-all duration-300 ease-in-out;
+  @apply uppercase no-underline;
+  color: hsl(var(--fancy-line));
+}
+
+.fancy-button .top-key {
+  @apply h-0.5 w-6 absolute -top-0.5 left-2.5 bg-[#212121];
+  @apply transition-all duration-500 ease-out;
+}
+
+.fancy-button .bottom-key-1 {
+  @apply h-0.5 w-6 absolute -bottom-0.5 right-7 bg-[#212121];
+  @apply transition-all duration-500 ease-out;
+}
+
+.fancy-button .bottom-key-2 {
+  @apply h-0.5 w-2.5 absolute -bottom-0.5 right-2.5 bg-[#212121];
+  @apply transition-all duration-500 ease-out;
+}
+
+.fancy-button:hover {
+  color: hsl(var(--fancy-line));
+  background-color: hsl(var(--fancy-bg));
+}
+
+.fancy-button:hover::before {
+  @apply w-4 bg-black;
+}
+
+.fancy-button:hover .text {
+  @apply text-black pl-6;
+}
+
+.fancy-button:hover .top-key {
+  @apply -left-0.5 w-0;
+}
+
+.fancy-button:hover .bottom-key-1,
+.fancy-button:hover .bottom-key-2 {
+  @apply right-0 w-0;
+}
